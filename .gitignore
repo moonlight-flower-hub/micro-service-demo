@@ -1,0 +1,14 @@
+# Maven打包生成的文件
+target/
+# IDEA项目配置文件夹
+.idea/
+*.iml
+# 日志文件
+logs/
+*.log
+# 环境变量配置
+.env
+# Docker临时文件
+.dockerignore
+# 系统隐藏文件
+.DS_Store
